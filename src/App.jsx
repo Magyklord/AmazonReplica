@@ -7,6 +7,8 @@ import Deals from './pages/Deals.jsx';
 import Cart from './pages/Cart.jsx';
 import Orders from './pages/Orders.jsx';
 import Search from './pages/Search.jsx';
+import Category from './pages/Category.jsx';
+
 
 
 
@@ -29,6 +31,10 @@ function App() {
         <Route path="/cart" element={<Cart />} />
         <Route path="/orders" element={<Orders />} />
         <Route path="/search" element={<Search onAddToCart={handleAddToCart} />} />
+        <Route path="/fresh" element={<Category category="Fresh" onAddToCart={handleAddToCart} />} />
+        <Route path="/mobiles" element={<Category category="Mobiles" onAddToCart={handleAddToCart} />} />
+        <Route path="/electronics" element={<Category category="Electronics" onAddToCart={handleAddToCart} />} />
+
 
       <Route
         path="*"
