@@ -1,0 +1,33 @@
+.navbar {
+  height: 39px;
+  display: flex;
+  align-items: center;
+  background-color: #232f3e; /* Amazon's secondary navy bar */
+  padding: 0 12px;
+  gap: 6px;
+  overflow-x: auto; /* Lets users scroll horizontally on smaller screens */
+}
+
+.navbar-link {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 6px 10px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  white-space: nowrap; /* Keeps multi-word links like "Today's Deals" on one line */
+}
+
+.navbar-link:hover {
+  border-color: white;
+}
+
+.navbar-all {
+  font-weight: bold;
+}
+
+/* Automatically applied by NavLink when the URL matches */
+.navbar-link.active {
+  border-color: #febd69;
+  color: #febd69;
+}
